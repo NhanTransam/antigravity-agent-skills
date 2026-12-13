@@ -1,3 +1,24 @@
+# NhanTransam Antigravity Agent Skills (13 Full-Stack & Creative Skills)
+
+Bộ **13 Agent Skills** chuẩn mở `SKILL.md` tối ưu cho **Google Antigravity**, **Claude Code**, **Cursor**, **Codex**, **Gemini CLI** và hơn 35 coding agents khác.
+
+## Cài đặt nhanh bằng 1 lệnh
+
+```bash
+# Cài toàn bộ 13 skills vào dự án hiện tại
+npx skills add NhanTransam/antigravity-agent-skills -y
+
+# Cài global cho toàn máy
+npx skills add NhanTransam/antigravity-agent-skills -g -y
+
+# Chỉ cài 1 skill cụ thể (ví dụ web-ui-craft)
+npx skills add NhanTransam/antigravity-agent-skills --skill web-ui-craft
+```
+
+Hoặc trên **Google Antigravity Web / App**, chỉ cần gắn repository `NhanTransam/antigravity-agent-skills` vào **Project Resources** — Antigravity sẽ tự động nạp toàn bộ `.agents/skills/`.
+
+---
+
 # Master Skills Hub — Bộ 13 Skill Đa Mảng (Web + Video + 3D + Game + Tối Ưu)
 
 Toàn bộ bộ skill đã được xây dựng theo chuẩn mở `SKILL.md` (dùng được cho Antigravity, Claude Code, Cursor, Codex, Windsurf...) và chia gọn thành **2 gói**:
