@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nhantransam-dev-skills",
+  "displayName": "Fullstack Web, Video, 3D & Game Suite",
+  "version": "1.0.0",
+  "description": "13 separate slash skills for Web UI/UX, React/Next.js, Tailwind/shadcn, Supabase, Graphify, Superpowers, Remotion/FFmpeg, Blender 3D, Game Dev & Optimization.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "NhanTransam",
+    "url": "https://github.com/NhanTransam"
+  },
+  "homepage": "https://github.com/NhanTransam/antigravity-agent-skills",
+  "repository": "https://github.com/NhanTransam/antigravity-agent-skills",
+  "license": "MIT",
+  "keywords": ["web", "nextjs", "tailwind", "supabase", "remotion", "ffmpeg", "blender", "gamedev", "optimization"],
+  "suggestedPrompts": [
+    "Thiết kế landing page chuẩn studio không mùi AI với /web-ui-craft",
+    "Tối ưu ứng dụng React 19 & Next.js App Router với /web-react-nextjs",
+    "Cắt khoảng lặng và xuất video TikTok 9:16 với /video-edit-remotion-ffmpeg"
+  ]
+}
